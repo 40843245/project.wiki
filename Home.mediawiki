@@ -161,7 +161,15 @@ Case 3: 若該組測資的數值多於9個數值。
 
 3. 當該文字欄沒被選擇時，會一起檢查這三個文字欄的數值，而不是只有該文字欄。
 
+== 更多說明 ==
+If you want to learn more about introduction to this project, recommend to visit the uploaded docs in GitHub.
 
+
+About Abstract, Motivation, Functionality etc in this project,
+
+https://github.com/40843245/project/blob/main/collegeProject/introduction/csiewiki/%E5%B0%88%E9%A1%8C%E8%A3%BD%E4%BD%9C_%E6%91%98%E8%A6%81.odt
+
+About Detailed technique, Environment, IDE etc about this project.
 
 == 教學 ==
 === 我的GitHub筆記 ===
