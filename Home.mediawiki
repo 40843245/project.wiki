@@ -12,6 +12,63 @@
 
  黃奕捷 
 
+
+== 摘要 == 
+=== 中文 ===
+==== 摘要 ====
+先簡單介紹仿生視覺技術，再簡單介紹VR和AR，最後再簡單介紹Unity並敘述它們間的關聯。
+簡單來說，仿生視覺技術是模仿動物看東西的一個技術。
+VR 是Virtual Reality的縮寫。簡單來說，VR指在虛擬世界中模擬真實世界的樣子。
+AR 是Augment Reality的縮寫。簡單來說，VR指結合在虛擬世界中的樣子和真實世界中的樣子，來把虛擬世界擴增至真實世界。
+Unity 這間公司專門開發Real-time APP包括行動裝置APP、VR APP、AR APP等。
+那它們有甚麼關聯?剛剛提到Unity 可以開發VR APP、 AR APP。而仔細想想仿生視覺和VR的敘述，就不難發現VR一定用到仿生視覺技術，然而VR技術不只這些，他還牽扯到戴上VR頭盔的樣子。（在仿生視覺技術中不一定會戴VR頭盔）。而AR則需要更多進階和先進的技術。可以這麼說，仿生視覺技術是VR的子集合。VR是AR的子集合。因敝人的能力有限及手邊資源有限（硬體部分只有一台可用的筆電、一支可用的手機和其他老師送我的Google VR 頭盔(該頭盔用紙盒做得)），所以無法製作VR專案及開發VR相關產品，當然更不用說AR。在此說聲抱歉。ごめんと言って。
+==== 中文關鍵字 ====
+仿生
+視覺
+視覺模擬					
+仿生視覺模擬					
+Unity
+Unity Editor
+Unity Hub
+=== 英文 ===
+=== 摘要 ====
+Notice that for the following paragraph, it is translated by Google Translator.
+However, I had modified it.
+
+First, I briefly introduce bionic vision technology, then VR and AR, and finally Unity and describe the relationship between them.
+Simply put, bionic vision technology is a technology that imitates animals to see objects.
+VR stands for Virtual Reality. Simply put, VR refers to simulating the appearance of the real world in a virtual world.
+While AR stands for Augment Reality. Simply put, AR refers to combining the appearance in the virtual world with the appearance in the real world to amplify the virtual world into the real world.
+Unity is a company specializing in the development of Real-time APP, including mobile device APP, VR APP, AR APP, etc.
+So what is their relationship? I had discussed that Unity can develop VR APP and AR APP. And if you think about the description of bionic vision and VR carefully, it is not difficult to find that VR must involve bionic vision technology, however, VR also involves the appearance of wearing a VR headset. (Wearing a VR headset is not necessary in bionic vision technology). On the other hand, AR requires more advanced and advanced technologies. It can be said that bionic vision technology is a subset of VR. VR is a subset of AR. Due to my poor ability and limited resources at hand (For the part of hardware, I only have an usable notebook, an usable mobile phone and the Google VR headset offered by other teachers (the headset is made of carton)), it is impossible to make a VR project and develop VR related products, not to mention AR of course for me. Sorry for this. ごめんと言って.
+==== 英文關鍵字 ====
+Bionics
+Visual
+Visual stimulation Bionics 
+Unity
+Unity Editor
+Unity Hub
+
+
+== 系統功能與特色 ==
+
+=== 功能===
+
+ 以version 2 (demo_2_1.unity和demo_2_2.unity場景檔)為例。
+ 詳見文件<<專題製作摘要>>的功能區。
+
+=== 特色 ===
+
+ 仿生視覺模擬：
+ 根據TMP_InputField的數值當作ＸＹＺ軸的數值，用腳本來設定該對應的照相機的位置為TMP_InputField的數值並自動轉向至照射物件。
+
+ 讀入檔案：
+ 選擇視窗裡的文字檔並將讀入文字檔的數值。
+
+ 寫入檔案：
+ 選擇視窗裡的文字檔並將數值寫入文字檔。
+
+
 == 系統環境 ==
 
 OS:
@@ -85,60 +142,6 @@ Here are equipment that you have to build an project.
 通訊設備/協定:
   None
 
-
-== 系統功能與特色 ==
-
-=== 功能===
-
- 以version 2 (demo_2_1.unity和demo_2_2.unity場景檔)為例。
- 詳見文件<<專題製作摘要>>的功能區。
-
-=== 特色 ===
-
- 仿生視覺模擬：
- 根據TMP_InputField的數值當作ＸＹＺ軸的數值，用腳本來設定該對應的照相機的位置為TMP_InputField的數值並自動轉向至照射物件。
-
- 讀入檔案：
- 選擇視窗裡的文字檔並將讀入文字檔的數值。
-
- 寫入檔案：
- 選擇視窗裡的文字檔並將數值寫入文字檔。
-
-== 摘要 == 
-=== 中文 ===
-==== 摘要 ====
-先簡單介紹仿生視覺技術，再簡單介紹VR和AR，最後再簡單介紹Unity並敘述它們間的關聯。
-簡單來說，仿生視覺技術是模仿動物看東西的一個技術。
-VR 是Virtual Reality的縮寫。簡單來說，VR指在虛擬世界中模擬真實世界的樣子。
-AR 是Augment Reality的縮寫。簡單來說，VR指結合在虛擬世界中的樣子和真實世界中的樣子，來把虛擬世界擴增至真實世界。
-Unity 這間公司專門開發Real-time APP包括行動裝置APP、VR APP、AR APP等。
-那它們有甚麼關聯?剛剛提到Unity 可以開發VR APP、 AR APP。而仔細想想仿生視覺和VR的敘述，就不難發現VR一定用到仿生視覺技術，然而VR技術不只這些，他還牽扯到戴上VR頭盔的樣子。（在仿生視覺技術中不一定會戴VR頭盔）。而AR則需要更多進階和先進的技術。可以這麼說，仿生視覺技術是VR的子集合。VR是AR的子集合。因敝人的能力有限及手邊資源有限（硬體部分只有一台可用的筆電、一支可用的手機和其他老師送我的Google VR 頭盔(該頭盔用紙盒做得)），所以無法製作VR專案及開發VR相關產品，當然更不用說AR。在此說聲抱歉。ごめんと言って。
-==== 中文關鍵字 ====
-仿生
-視覺
-視覺模擬					
-仿生視覺模擬					
-Unity
-Unity Editor
-Unity Hub
-=== 英文 ===
-=== 摘要 ====
-Notice that for the following paragraph, it is translated by Google Translator.
-However, I had modified it.
-
-First, I briefly introduce bionic vision technology, then VR and AR, and finally Unity and describe the relationship between them.
-Simply put, bionic vision technology is a technology that imitates animals to see objects.
-VR stands for Virtual Reality. Simply put, VR refers to simulating the appearance of the real world in a virtual world.
-While AR stands for Augment Reality. Simply put, AR refers to combining the appearance in the virtual world with the appearance in the real world to amplify the virtual world into the real world.
-Unity is a company specializing in the development of Real-time APP, including mobile device APP, VR APP, AR APP, etc.
-So what is their relationship? I had discussed that Unity can develop VR APP and AR APP. And if you think about the description of bionic vision and VR carefully, it is not difficult to find that VR must involve bionic vision technology, however, VR also involves the appearance of wearing a VR headset. (Wearing a VR headset is not necessary in bionic vision technology). On the other hand, AR requires more advanced and advanced technologies. It can be said that bionic vision technology is a subset of VR. VR is a subset of AR. Due to my poor ability and limited resources at hand (For the part of hardware, I only have an usable notebook, an usable mobile phone and the Google VR headset offered by other teachers (the headset is made of carton)), it is impossible to make a VR project and develop VR related products, not to mention AR of course for me. Sorry for this. ごめんと言って.
-==== 英文關鍵字 ====
-Bionics
-Visual
-Visual stimulation Bionics 
-Unity
-Unity Editor
-Unity Hub
 
 == 注意事項 ==
 1.讀入檔案和寫入檔案功能只能正常運作在Unity Editor mode，
